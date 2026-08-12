@@ -1,0 +1,380 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: black;
+    color: white;
+    margin: 0;
+    overflow: hidden;
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+.sidebar{
+    width: 340px;
+    background-color: black;
+    margin-right: 0.5rem;
+}
+
+.main-content{
+    flex:1;
+    border-radius: 1rem;
+    background-color:#121212;
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+
+.music-player{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+    background-color: black;
+    left: 0;
+
+}
+
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+
+}
+.navoptions{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+
+.navoptions i{
+    font-size: 1.25rem ;
+}
+.navoptions:hover{
+    opacity: 1;
+}
+.navoptions a{
+    font-size: 1.2rem;
+    margin-left: 1rem;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.library{
+    background-color: #121212;
+    height: 100%;
+    border-radius: 1rem;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+
+}
+
+.options{
+    display: flex;
+    justify-content:space-between ;
+}
+.libraryoptions img{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+
+.icons{
+    font-size: 1.25rem;
+    display: flex;
+}
+.icons i{
+    opacity:0.7;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+.icons i:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+.box{
+    height: 8rem;
+    background-color: #232323;
+    border-radius: 0.75rem;
+    margin: 0.75rem 0 1.75rem 0;
+    padding: 0.75rem 1rem;
+}
+
+.boxp1{
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.boxp2{
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.badge{
+    background-color: #fff;
+    border-radius:100px;
+    border: none;
+    padding:0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+    cursor: pointer;
+
+}
+
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    z-index: 10;
+}
+
+.sticky-nav-icons{
+    margin-left: 0.75rem;
+}
+.nav-item{
+    margin-right: 1rem;
+}
+.dark-badge{
+    background-color: black;
+    color: white; 
+}
+
+@media (max-width : 1000px) {
+    .hide{
+        display: none;
+    }
+    
+}
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color:#232323;
+    width: 150px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+.card-image{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card-title{
+    font-weight: 600;
+}
+.card-info{
+    font-size: 0.85rem;
+    opacity: 0.5;
+}
+
+.footer{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.line{
+    width: 90%;
+    height: 55%;
+    border-top: 2px solid white;
+    opacity: 0.4;
+
+}
+
+.music-player{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.player{
+    width:50%;
+}
+
+
+.player-control-icons{
+    height: 1rem;
+    margin-right: 1.75rem;
+    opacity: 0.7;
+}
+
+.player-control-icons:hover{
+    opacity: 1;;
+}
+
+.player-controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playbackbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progressbar{
+    width:60%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.progressbar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 4px;
+}
+.progressbar::-webkit-slider-thumb{
+    appearance: none;
+    background-color:#1bd760;
+    border-radius: 50%;
+    height: 16px;
+    width: 16px;
+    margin: -6px; 
+}
+
+.album{
+    width: 25%;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    line-height: 0.5;
+
+}
+.album img{
+    margin-left: 1rem;
+    height: 50px;
+   
+}
+.album-text{
+    margin-left: 0.6rem;
+}
+
+.album-icons i{
+    position: relative;
+    left: 150px;
+    opacity: 0.7;
+}
+
+.controls{
+    width:25%;
+    background-color: rgb(0, 0, 0);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls img{
+    height: 50%;
+    margin-left: 10px;
+    opacity: 0.7;
+}
+
+.controls img:hover{
+    opacity: 1;
+}
+
+.controlrange{
+    appearance: none;
+    height: 4px;
+    border-radius: 10px;
+}
+
+.controlrange::-webkit-slider-thumb{
+ -webkit-appearance: none;
+  appearance: none;
+}
+
+.sidebarend{
+    height: 6rem;
+    width:300px;
+    background-color: azure;
+}
+
+.libend{
+    height: 6rem;
+    width: 300px;
+    margin: 0 0 3rem 0;
+    padding: 0 1.5rem;
+}
+
+.liblinks{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    align-content: flex-end;
+}
+.liblinks li{
+    color: #b3b3b3;
+    font-size: 12px;
+    font-weight: 300;
+    margin-right: 14px;
+    margin-bottom: 10px;
+    gap: 12px 16px;
+    
+}
+
+.liblinks li:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+.libendcookies{
+    font-size: 12px;
+}
+
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #727272;
+  border-radius: 500px; /* Fully rounded pill shape */
+  padding: 5px 16px;
+  margin-left: 30px;
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.1s ease;
+}
+
+.lang-btn i {
+  font-size: 16px;
+}
+
+/* Hover state matching Spotify/dark theme UI standards */
+.lang-btn:hover {
+  border-color: #ffffff;
+  transform: scale(1.04);
+}
+
